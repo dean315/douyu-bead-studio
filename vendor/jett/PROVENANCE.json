@@ -1,0 +1,14 @@
+{
+  "repository": "https://github.com/Jett-Wu/Perler_Beads_Generator",
+  "commit": "aa360a1d50f9dd3d87a30354960f3f718bd412a4",
+  "license": "MIT",
+  "files": [
+    "src/imageToBeads.ts",
+    "src/palette.ts"
+  ],
+  "adaptations": [
+    "TypeScript types removed for buildless browser modules",
+    "ImageData entrypoint and optional explicit output height",
+    "Exact RGB cache; conversion decisions unchanged"
+  ]
+}
